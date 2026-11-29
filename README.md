@@ -1,5 +1,7 @@
 # 在线印章生成器（纯 HTML 单文件）
 
+**在线体验：https://houguang.github.io/seal-generator/**
+
 一个零依赖、零构建的电子印章生成工具。整个应用只有一个 `index.html`，双击即可在浏览器中使用，也可以直接放到任何静态托管上。
 
 参考 [速设印章](https://www.susheyinzhang.com/) 的功能形态，用 Canvas 2D 从零实现，全部渲染在本地完成，不联网、不上传任何数据。
